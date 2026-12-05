@@ -1,18 +1,18 @@
 [
   {
-    "ticker": "QQQM",
-    "name": "QQQM",
+    "ticker": "SPY",
+    "name": "SPY",
     "market": "us",
     "is_fund": false,
     "date": "2026-12-04",
-    "close": "269.52",
+    "close": "728.08",
     "currency": "$",
     "position": "cash",
-    "entry_ref": "286.90",
+    "entry_ref": "742.10",
     "exit_ref": "-",
-    "distance_pct": -6.06,
+    "distance_pct": -1.89,
     "action": "WAIT_CASH",
-    "updated_at": "2026-12-04 23:07:58"
+    "updated_at": "2026-12-05 23:10:11"
   },
   {
     "ticker": "SMH",
@@ -27,7 +27,22 @@
     "exit_ref": "-",
     "distance_pct": -16.67,
     "action": "WAIT_CASH",
-    "updated_at": "2026-12-04 23:07:58"
+    "updated_at": "2026-12-05 23:10:11"
+  },
+  {
+    "ticker": "QQQM",
+    "name": "QQQM",
+    "market": "us",
+    "is_fund": false,
+    "date": "2026-12-04",
+    "close": "269.52",
+    "currency": "$",
+    "position": "cash",
+    "entry_ref": "286.90",
+    "exit_ref": "-",
+    "distance_pct": -6.06,
+    "action": "WAIT_CASH",
+    "updated_at": "2026-12-05 23:10:11"
   },
   {
     "ticker": "GLD",
@@ -42,22 +57,7 @@
     "exit_ref": "333.81",
     "distance_pct": 3.92,
     "action": "HOLD_LONG",
-    "updated_at": "2026-12-04 23:07:58"
-  },
-  {
-    "ticker": "SPY",
-    "name": "SPY",
-    "market": "us",
-    "is_fund": false,
-    "date": "2026-12-04",
-    "close": "728.08",
-    "currency": "$",
-    "position": "cash",
-    "entry_ref": "742.10",
-    "exit_ref": "-",
-    "distance_pct": -1.89,
-    "action": "WAIT_CASH",
-    "updated_at": "2026-12-04 23:07:58"
+    "updated_at": "2026-12-05 23:10:11"
   },
   {
     "ticker": "VNQ",
@@ -72,37 +72,7 @@
     "exit_ref": "94.84",
     "distance_pct": 1.9,
     "action": "HOLD_LONG",
-    "updated_at": "2026-12-04 23:07:58"
-  },
-  {
-    "ticker": "SPMO",
-    "name": "SPMO",
-    "market": "us",
-    "is_fund": false,
-    "date": "2026-12-04",
-    "close": "128.12",
-    "currency": "$",
-    "position": "cash",
-    "entry_ref": "135.97",
-    "exit_ref": "-",
-    "distance_pct": -5.77,
-    "action": "WAIT_CASH",
-    "updated_at": "2026-12-04 23:07:58"
-  },
-  {
-    "ticker": "DIVB",
-    "name": "DIVB",
-    "market": "us",
-    "is_fund": false,
-    "date": "2026-12-04",
-    "close": "71.48",
-    "currency": "$",
-    "position": "cash",
-    "entry_ref": "71.85",
-    "exit_ref": "-",
-    "distance_pct": -0.51,
-    "action": "WAIT_CASH",
-    "updated_at": "2026-12-04 23:07:58"
+    "updated_at": "2026-12-05 23:10:11"
   },
   {
     "ticker": "XLV",
@@ -117,37 +87,37 @@
     "exit_ref": "-",
     "distance_pct": -2.46,
     "action": "WAIT_CASH",
-    "updated_at": "2026-12-04 23:07:58"
+    "updated_at": "2026-12-05 23:10:11"
   },
   {
-    "ticker": "0050.TW",
-    "name": "元大台灣50",
-    "market": "tw",
-    "is_fund": false,
-    "date": "2026-12-04",
-    "close": "96.40",
-    "currency": "NT$",
-    "position": "long",
-    "entry_ref": "-",
-    "exit_ref": "89.37",
-    "distance_pct": 7.87,
-    "action": "HOLD_LONG",
-    "updated_at": "2026-12-04 23:07:58"
-  },
-  {
-    "ticker": "BOAT",
-    "name": "BOAT",
+    "ticker": "SPMO",
+    "name": "SPMO",
     "market": "us",
     "is_fund": false,
     "date": "2026-12-04",
-    "close": "49.22",
+    "close": "128.12",
     "currency": "$",
     "position": "cash",
-    "entry_ref": "49.54",
+    "entry_ref": "135.97",
     "exit_ref": "-",
-    "distance_pct": -0.65,
+    "distance_pct": -5.77,
     "action": "WAIT_CASH",
-    "updated_at": "2026-12-04 23:07:58"
+    "updated_at": "2026-12-05 23:10:11"
+  },
+  {
+    "ticker": "DIVB",
+    "name": "DIVB",
+    "market": "us",
+    "is_fund": false,
+    "date": "2026-12-04",
+    "close": "71.48",
+    "currency": "$",
+    "position": "cash",
+    "entry_ref": "71.85",
+    "exit_ref": "-",
+    "distance_pct": -0.51,
+    "action": "WAIT_CASH",
+    "updated_at": "2026-12-05 23:10:11"
   },
   {
     "ticker": "DBC",
@@ -162,7 +132,7 @@
     "exit_ref": "-",
     "distance_pct": -5.46,
     "action": "WAIT_CASH",
-    "updated_at": "2026-12-04 23:07:58"
+    "updated_at": "2026-12-05 23:10:11"
   },
   {
     "ticker": "XLF",
@@ -177,7 +147,37 @@
     "exit_ref": "-",
     "distance_pct": -1.89,
     "action": "WAIT_CASH",
-    "updated_at": "2026-12-04 23:07:58"
+    "updated_at": "2026-12-05 23:10:11"
+  },
+  {
+    "ticker": "BOAT",
+    "name": "BOAT",
+    "market": "us",
+    "is_fund": false,
+    "date": "2026-12-04",
+    "close": "49.22",
+    "currency": "$",
+    "position": "cash",
+    "entry_ref": "49.54",
+    "exit_ref": "-",
+    "distance_pct": -0.65,
+    "action": "WAIT_CASH",
+    "updated_at": "2026-12-05 23:10:11"
+  },
+  {
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
+    "market": "tw",
+    "is_fund": false,
+    "date": "2026-12-04",
+    "close": "96.40",
+    "currency": "NT$",
+    "position": "long",
+    "entry_ref": "-",
+    "exit_ref": "89.37",
+    "distance_pct": 7.87,
+    "action": "HOLD_LONG",
+    "updated_at": "2026-12-05 23:10:11"
   },
   {
     "ticker": "00935.TW",
@@ -192,37 +192,7 @@
     "exit_ref": "43.80",
     "distance_pct": 9.73,
     "action": "HOLD_LONG",
-    "updated_at": "2026-12-04 23:07:58"
-  },
-  {
-    "ticker": "25YTW.EZ",
-    "name": "統一新亞洲科技能源基金",
-    "market": "tw",
-    "is_fund": true,
-    "date": "2026-12-03",
-    "close": "110.21",
-    "currency": "NT$",
-    "position": "long",
-    "entry_ref": "-",
-    "exit_ref": "101.12",
-    "distance_pct": 8.99,
-    "action": "HOLD_LONG",
-    "updated_at": "2026-12-04 23:07:58"
-  },
-  {
-    "ticker": "33YTW.EZ",
-    "name": "統一全球新科技基金",
-    "market": "tw",
-    "is_fund": true,
-    "date": "2026-12-03",
-    "close": "98.72",
-    "currency": "NT$",
-    "position": "long",
-    "entry_ref": "-",
-    "exit_ref": "95.15",
-    "distance_pct": 3.75,
-    "action": "HOLD_LONG",
-    "updated_at": "2026-12-04 23:07:58"
+    "updated_at": "2026-12-05 23:10:11"
   },
   {
     "ticker": "10YTW.EZ",
@@ -237,6 +207,36 @@
     "exit_ref": "554.08",
     "distance_pct": 9.62,
     "action": "HOLD_LONG",
-    "updated_at": "2026-12-04 23:07:58"
+    "updated_at": "2026-12-05 23:10:11"
+  },
+  {
+    "ticker": "33YTW.EZ",
+    "name": "統一全球新科技基金",
+    "market": "tw",
+    "is_fund": true,
+    "date": "2026-12-03",
+    "close": "98.72",
+    "currency": "NT$",
+    "position": "long",
+    "entry_ref": "-",
+    "exit_ref": "95.15",
+    "distance_pct": 3.75,
+    "action": "HOLD_LONG",
+    "updated_at": "2026-12-05 23:10:11"
+  },
+  {
+    "ticker": "25YTW.EZ",
+    "name": "統一新亞洲科技能源基金",
+    "market": "tw",
+    "is_fund": true,
+    "date": "2026-12-03",
+    "close": "110.21",
+    "currency": "NT$",
+    "position": "long",
+    "entry_ref": "-",
+    "exit_ref": "101.12",
+    "distance_pct": 8.99,
+    "action": "HOLD_LONG",
+    "updated_at": "2026-12-05 23:10:11"
   }
 ]
