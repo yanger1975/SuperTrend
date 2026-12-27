@@ -12,7 +12,7 @@
     "exit_ref": "-",
     "distance_pct": -2.1,
     "action": "WAIT_CASH",
-    "updated_at": "2026-12-26 23:08:27"
+    "updated_at": "2026-12-27 23:01:54"
   },
   {
     "ticker": "GLD",
@@ -27,22 +27,7 @@
     "exit_ref": "-",
     "distance_pct": -3.1,
     "action": "WAIT_CASH",
-    "updated_at": "2026-12-26 23:08:27"
-  },
-  {
-    "ticker": "SMH",
-    "name": "SMH",
-    "market": "us",
-    "is_fund": false,
-    "date": "2026-12-24",
-    "close": "448.65",
-    "currency": "$",
-    "position": "cash",
-    "entry_ref": "505.55",
-    "exit_ref": "-",
-    "distance_pct": -11.26,
-    "action": "WAIT_CASH",
-    "updated_at": "2026-12-26 23:08:27"
+    "updated_at": "2026-12-27 23:01:54"
   },
   {
     "ticker": "SPY",
@@ -57,22 +42,22 @@
     "exit_ref": "714.61",
     "distance_pct": 3.59,
     "action": "HOLD_LONG",
-    "updated_at": "2026-12-26 23:08:27"
+    "updated_at": "2026-12-27 23:01:54"
   },
   {
-    "ticker": "VNQ",
-    "name": "VNQ",
+    "ticker": "SMH",
+    "name": "SMH",
     "market": "us",
     "is_fund": false,
     "date": "2026-12-24",
-    "close": "98.04",
+    "close": "448.65",
     "currency": "$",
-    "position": "long",
-    "entry_ref": "-",
-    "exit_ref": "95.67",
-    "distance_pct": 2.48,
-    "action": "HOLD_LONG",
-    "updated_at": "2026-12-26 23:08:27"
+    "position": "cash",
+    "entry_ref": "505.55",
+    "exit_ref": "-",
+    "distance_pct": -11.26,
+    "action": "WAIT_CASH",
+    "updated_at": "2026-12-27 23:01:54"
   },
   {
     "ticker": "DIVB",
@@ -87,22 +72,7 @@
     "exit_ref": "66.26",
     "distance_pct": 5.27,
     "action": "HOLD_LONG",
-    "updated_at": "2026-12-26 23:08:27"
-  },
-  {
-    "ticker": "SPMO",
-    "name": "SPMO",
-    "market": "us",
-    "is_fund": false,
-    "date": "2026-12-24",
-    "close": "129.01",
-    "currency": "$",
-    "position": "cash",
-    "entry_ref": "131.42",
-    "exit_ref": "-",
-    "distance_pct": -1.83,
-    "action": "WAIT_CASH",
-    "updated_at": "2026-12-26 23:08:27"
+    "updated_at": "2026-12-27 23:01:54"
   },
   {
     "ticker": "XLV",
@@ -117,22 +87,37 @@
     "exit_ref": "-",
     "distance_pct": -1.55,
     "action": "WAIT_CASH",
-    "updated_at": "2026-12-26 23:08:27"
+    "updated_at": "2026-12-27 23:01:54"
   },
   {
-    "ticker": "BOAT",
-    "name": "BOAT",
+    "ticker": "VNQ",
+    "name": "VNQ",
     "market": "us",
     "is_fund": false,
     "date": "2026-12-24",
-    "close": "50.79",
+    "close": "98.04",
     "currency": "$",
     "position": "long",
     "entry_ref": "-",
-    "exit_ref": "46.87",
-    "distance_pct": 8.36,
+    "exit_ref": "95.67",
+    "distance_pct": 2.48,
     "action": "HOLD_LONG",
-    "updated_at": "2026-12-26 23:08:27"
+    "updated_at": "2026-12-27 23:01:54"
+  },
+  {
+    "ticker": "SPMO",
+    "name": "SPMO",
+    "market": "us",
+    "is_fund": false,
+    "date": "2026-12-24",
+    "close": "129.01",
+    "currency": "$",
+    "position": "cash",
+    "entry_ref": "131.42",
+    "exit_ref": "-",
+    "distance_pct": -1.83,
+    "action": "WAIT_CASH",
+    "updated_at": "2026-12-27 23:01:54"
   },
   {
     "ticker": "XLF",
@@ -147,7 +132,22 @@
     "exit_ref": "54.15",
     "distance_pct": 3.6,
     "action": "HOLD_LONG",
-    "updated_at": "2026-12-26 23:08:27"
+    "updated_at": "2026-12-27 23:01:54"
+  },
+  {
+    "ticker": "BOAT",
+    "name": "BOAT",
+    "market": "us",
+    "is_fund": false,
+    "date": "2026-12-24",
+    "close": "50.79",
+    "currency": "$",
+    "position": "long",
+    "entry_ref": "-",
+    "exit_ref": "46.87",
+    "distance_pct": 8.36,
+    "action": "HOLD_LONG",
+    "updated_at": "2026-12-27 23:01:54"
   },
   {
     "ticker": "DBC",
@@ -162,22 +162,7 @@
     "exit_ref": "-",
     "distance_pct": -5.32,
     "action": "WAIT_CASH",
-    "updated_at": "2026-12-26 23:08:27"
-  },
-  {
-    "ticker": "0050.TW",
-    "name": "元大台灣50",
-    "market": "tw",
-    "is_fund": false,
-    "date": "2026-12-24",
-    "close": "89.25",
-    "currency": "NT$",
-    "position": "cash",
-    "entry_ref": "94.13",
-    "exit_ref": "-",
-    "distance_pct": -5.18,
-    "action": "WAIT_CASH",
-    "updated_at": "2026-12-26 23:08:27"
+    "updated_at": "2026-12-27 23:01:54"
   },
   {
     "ticker": "00935.TW",
@@ -192,22 +177,22 @@
     "exit_ref": "-",
     "distance_pct": -17.57,
     "action": "WAIT_CASH",
-    "updated_at": "2026-12-26 23:08:27"
+    "updated_at": "2026-12-27 23:01:54"
   },
   {
-    "ticker": "33YTW.EZ",
-    "name": "統一全球新科技基金",
+    "ticker": "0050.TW",
+    "name": "元大台灣50",
     "market": "tw",
-    "is_fund": true,
-    "date": "2026-12-23",
-    "close": "100.60",
+    "is_fund": false,
+    "date": "2026-12-24",
+    "close": "89.25",
     "currency": "NT$",
-    "position": "long",
-    "entry_ref": "-",
-    "exit_ref": "91.57",
-    "distance_pct": 9.86,
-    "action": "HOLD_LONG",
-    "updated_at": "2026-12-26 23:08:27"
+    "position": "cash",
+    "entry_ref": "94.13",
+    "exit_ref": "-",
+    "distance_pct": -5.18,
+    "action": "WAIT_CASH",
+    "updated_at": "2026-12-27 23:01:54"
   },
   {
     "ticker": "25YTW.EZ",
@@ -222,7 +207,22 @@
     "exit_ref": "99.14",
     "distance_pct": 3.32,
     "action": "HOLD_LONG",
-    "updated_at": "2026-12-26 23:08:27"
+    "updated_at": "2026-12-27 23:01:54"
+  },
+  {
+    "ticker": "33YTW.EZ",
+    "name": "統一全球新科技基金",
+    "market": "tw",
+    "is_fund": true,
+    "date": "2026-12-23",
+    "close": "100.60",
+    "currency": "NT$",
+    "position": "long",
+    "entry_ref": "-",
+    "exit_ref": "91.57",
+    "distance_pct": 9.86,
+    "action": "HOLD_LONG",
+    "updated_at": "2026-12-27 23:01:54"
   },
   {
     "ticker": "10YTW.EZ",
@@ -237,6 +237,6 @@
     "exit_ref": "-",
     "distance_pct": -0.64,
     "action": "WAIT_CASH",
-    "updated_at": "2026-12-26 23:08:27"
+    "updated_at": "2026-12-27 23:01:54"
   }
 ]
